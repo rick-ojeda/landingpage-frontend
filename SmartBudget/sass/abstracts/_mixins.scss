@@ -1,0 +1,21 @@
+@mixin flex-center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+@mixin padding($padding){
+    padding:$padding 0;
+}
+
+@mixin margin-bottom($margin){
+    margin-bottom:$margin;
+}
+
+@mixin margin($margin){
+    margin:$margin;
+}
+
+@mixin border-radius($radius){
+    border-radius:$radius;
+}

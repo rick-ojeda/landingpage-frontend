@@ -1,0 +1,10 @@
+@use '../abstracts/mixins';
+@use '../abstracts/variables';
+/* Características */
+
+body {
+    background: variables.$color-fondo;
+    font-family: variables.$font-family;
+    color: variables.$color-texto;
+    font-weight: variables.$font-weight;
+}

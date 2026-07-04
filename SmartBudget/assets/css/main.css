@@ -1,0 +1,119 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200;300;400;600;700;800&display=swap");
+/* Características */
+body {
+  background: #c1f8df;
+  font-family: "Nunito Sans", sans-serif;
+  color: #273b52;
+  font-weight: 600;
+}
+
+/* Configuraciones generales */
+/* Modelo de cajas */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Características */
+.caracteristicas {
+  padding: 20px 0;
+}
+.caracteristicas__titulo {
+  margin-bottom: 60px;
+  color: #273b52;
+}
+.caracteristicas .card {
+  background: #ECFDF5;
+  border: none;
+  border-radius: 20px;
+  height: 100%;
+}
+.caracteristicas .card .card-body {
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.caracteristicas .card .caracteristicas__icono {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #16A34A;
+}
+.caracteristicas .card .card-title {
+  min-height: 65px;
+  margin-bottom: 15px;
+  color: #273b52;
+  font-weight: 600;
+}
+.caracteristicas .card .card-text {
+  color: #4B5563;
+  text-align: left;
+}
+
+/* Header */
+.header {
+  background: white;
+  /* Barra de navegacion */
+}
+.header .navbar {
+  padding: 10px 0;
+}
+.header .navbar__logo {
+  width: auto;
+  max-height: 50px;
+}
+.header .navbar-nav {
+  /* Flexbox */
+  display: flex;
+  /* Modelo de cajas */
+  margin-left: auto; /* Elementos alineados a la derecha */
+}
+.header .navbar__link {
+  color: #273b52;
+}
+
+/* Hero */
+.hero {
+  padding: 60px 0;
+}
+.hero__titulo {
+  margin-bottom: 25px;
+  color: #273b52;
+}
+.hero__resaltado {
+  color: #16A34A;
+}
+.hero__descripcion {
+  margin-bottom: 30px;
+  color: #4B5563;
+  font-size: 20px;
+}
+.hero__imagen {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  background: white;
+  /* Flexbox */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+}
+.footer__texto {
+  /* Modelo de cajas */
+  margin: 0;
+  /* Alineacion de texto */
+  color: #4B5563;
+}/*# sourceMappingURL=main.css.map */

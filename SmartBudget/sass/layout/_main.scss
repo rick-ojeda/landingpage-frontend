@@ -1,0 +1,32 @@
+@use '../abstracts/mixins';
+@use '../abstracts/variables';
+/* Hero */
+
+
+.hero {
+ @include mixins.padding(60px);
+
+  &__titulo {
+    @include mixins.margin-bottom(25px);
+    color: variables.$color-texto;
+  }
+
+  &__resaltado {
+    color: variables.$color-icons;
+  }
+
+  &__descripcion {
+    @include mixins.margin-bottom(30px);
+    color: variables.$color-subtexto;
+    font-size: 20px;
+  }
+
+  &__imagen {
+    display: block;
+    width: 100%;
+    height: auto;
+    @include mixins.margin(20px);
+    @include mixins.border-radius(10px);
+  }
+}
+

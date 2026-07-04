@@ -1,0 +1,44 @@
+@use '../abstracts/mixins';
+@use '../abstracts/variables';
+/* Características */
+
+.caracteristicas {
+  @include mixins.padding(20px);
+
+  &__titulo {
+    @include mixins.margin-bottom(60px);
+    color: variables.$color-texto;
+  }
+
+  .card {
+    background: variables.$color-card;
+    border: none;
+    @include mixins.border-radius(20px);
+    height: 100%;
+
+    .card-body {
+      padding: 40px 25px;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .caracteristicas__icono {
+      font-size: 48px;
+      @include mixins.margin-bottom(20px);
+      color: variables.$color-icons;
+    }
+
+    .card-title {
+      min-height: 65px;
+      @include mixins.margin-bottom(15px);
+      color: variables.$color-texto;
+      font-weight: 600;
+    }
+
+    .card-text {
+      color: variables.$color-subtexto;
+      text-align: left;
+    }
+  }
+}

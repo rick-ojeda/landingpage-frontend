@@ -1,0 +1,36 @@
+@use '../abstracts/mixins';
+@use '../abstracts/variables';
+/* Header */
+
+.header {
+  background: variables.$color-header;
+
+/* Barra de navegacion */
+
+  .navbar {
+    @include mixins.padding(10px);
+
+    &__logo {
+      width: auto;
+      max-height: 50px;
+    }
+
+    &-nav {
+      
+      /* Flexbox */
+      
+      display: flex;
+      
+      /* Modelo de cajas */
+
+      margin-left: auto; /* Elementos alineados a la derecha */
+    }
+
+    &__link {
+      color: variables.$color-texto;
+    }
+  }
+}
+
+
+

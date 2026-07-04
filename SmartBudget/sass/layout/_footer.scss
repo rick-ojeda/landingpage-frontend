@@ -1,0 +1,21 @@
+@use '../abstracts/mixins';
+@use '../abstracts/variables';
+/* Footer */
+
+.footer {
+    background: variables.$color-footer;
+    
+    /* Flexbox */
+
+    @include mixins.flex-center;
+    @include mixins.padding(10px);
+
+  &__texto {
+
+    /* Modelo de cajas */
+    
+    @include mixins.margin(0); /* Alineacion de texto */
+    color: variables.$color-subtexto;
+  }
+}
+
